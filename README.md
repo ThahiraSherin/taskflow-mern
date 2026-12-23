@@ -264,22 +264,3 @@ I can explain every module, schema, middleware function, and Smart View calculat
 
 📄 License
 This project was built for the Frigga Cloud Software Developer Intern technical assessment.
-
-text
-
----
-
-### 🖼 Important: Upload the 3 screenshot files to your GitHub repo
-The README references:
-- `image.png`
-- `image-1.png`
-- `image-2.png`
-
-You must place those three actual PNG files in the **root of your `taskflow-mern` folder** (next to `README.md`) before pushing, otherwise GitHub will show broken image icons.
-
-Also ensure root `.gitignore` contains:
-```gitignore
-node_modules/
-.env
-dist/
-.DS_Store
